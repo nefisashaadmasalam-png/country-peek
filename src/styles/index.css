@@ -1,0 +1,33 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* FULL SCREEN FIX */
+html, body, #root {
+  height: 100%;
+}
+
+/* COLORFUL BACKGROUND */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+
+  background: linear-gradient(-45deg, #ff9a9e, #fbc2eb, #a6c1ee, #fddb92);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* ANIMATION */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}

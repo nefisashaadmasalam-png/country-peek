@@ -1,0 +1,91 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Layout */
+.country-page {
+  padding: 20px;
+}
+
+.country-page__layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.country-page__flag {
+  width: 300px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Info */
+.country-page__info {
+  flex: 1;
+}
+
+.country-page__name {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.country-page__official {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.country-page__details {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.country-page__details p {
+  margin-bottom: 8px;
+}
+
+/* Buttons */
+.back-btn {
+  padding: 8px 16px;
+  border: none;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.back-btn:hover {
+  background-color: #555;
+}
+
+/* Borders */
+.border-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 5px 5px 0 0;
+  background-color: #ddd;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Status messages */
+.page-status {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+}
+
+.page-status--error {
+  color: red;
+}
